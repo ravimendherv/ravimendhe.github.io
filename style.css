@@ -1933,3 +1933,262 @@ footer {
     bottom: 30px;
     right: 30px;
 }
+/* ===== v2: AI Engineer restructure ===== */
+.home .home-content .hero-sub {
+  font-size: 22px;
+  max-width: 640px;
+  margin: 18px 0 6px;
+  line-height: 1.5;
+}
+.home .home-content .hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.home .home-content .hero-ctas a {
+  font-size: 18px;
+  padding: 10px 26px;
+}
+.home .home-content .hero-ctas a.ghost {
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+.home .home-content .hero-ctas a.ghost:hover {
+  background: #fff;
+  color: #111;
+}
+
+.client-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0 24px;
+}
+.client-strip .client-label {
+  font-weight: 600;
+  color: #64748b;
+  margin-right: 4px;
+}
+
+.ai-work .case-h {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0f172a;
+  margin: 8px 0 6px;
+}
+.ai-work .project-desc {
+  flex-grow: 0;
+  margin-bottom: 10px;
+}
+.ai-work .case-stack {
+  margin-top: auto;
+  padding-top: 16px;
+  margin-bottom: 0;
+}
+.project-card code {
+  background: #f1f5f9;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+.project-card a {
+  color: var(--accent-blue);
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+.skill-group {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+}
+.skill-group h3 {
+  font-size: 1.1rem;
+  margin: 0 0 14px;
+  color: #1e293b;
+}
+.skill-group h3 i {
+  color: var(--accent-blue);
+  margin-right: 6px;
+}
+
+.achievements a.card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact .sub-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact .sub-title a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .home .home-content .hero-sub {
+    font-size: 17px;
+  }
+  .home .home-content .hero-ctas a {
+    font-size: 16px;
+    padding: 8px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about .column.right {
+    min-width: 0;
+    width: 100%;
+  }
+  .about .about-content .right p {
+    text-align: left;
+  }
+}
+
+.percentage {
+  white-space: nowrap;
+}
+
+.cert-group-title {
+  max-width: 1300px;
+  margin: 50px auto 24px;
+  padding: 0 20px;
+  font-size: 1.4rem;
+  color: #1e293b;
+}
+.cert-group-title:first-of-type {
+  margin-top: 10px;
+}
+.cert-group-title i {
+  color: #3b82f6;
+  margin-right: 6px;
+}
+.cert-group-title span {
+  color: #64748b;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.achievements {
+  height: auto;
+  overflow: visible;
+}
+
+/* all-projects section */
+.projects-all {
+  height: auto;
+  overflow: visible;
+}
+.project-group-title {
+  font-size: 1.5rem;
+  color: #f1f5f9;
+  margin: 50px 0 6px;
+}
+.project-group-title:first-of-type {
+  margin-top: 0;
+}
+.project-group-title i {
+  color: var(--accent-blue);
+  margin-right: 8px;
+}
+.project-group-title span {
+  color: #94a3b8;
+  font-weight: 400;
+  font-size: 1rem;
+}
+.project-group-sub {
+  color: #94a3b8;
+  margin: 0 0 22px;
+}
+.project-thumb-wrap {
+  height: 190px;
+  margin: -25px -25px 18px;
+  padding: 18px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.project-thumb-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+.personal-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.personal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px -8px rgba(0, 0, 0, 0.45);
+}
+.personal-card:hover .project-thumb-wrap img {
+  transform: scale(1.06);
+}
+.project-link {
+  margin-top: auto;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+.project-link:hover {
+  text-decoration: underline;
+}
+.timeline-item > .project-card {
+  max-width: 100%;
+}
+
+/* scrollable boxes (certifications + projects) */
+.scroll-box {
+  max-height: 960px;
+  overflow-y: auto;
+  padding: 10px 12px 10px 4px;
+  border-radius: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 transparent;
+}
+.scroll-box::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-box::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 8px;
+}
+.scroll-box::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-box.dark {
+  border: 1px solid #1e293b;
+  padding: 24px 16px 24px 20px;
+}
+.scroll-box .project-group-title:first-child,
+.scroll-box .cert-group-title:first-child {
+  margin-top: 0;
+}
+.scroll-hint {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+.scroll-hint.light {
+  text-align: center;
+  color: #64748b;
+  margin: -10px 0 20px;
+}
+@media (max-width: 600px) {
+  .scroll-box {
+    max-height: 80vh;
+  }
+}
