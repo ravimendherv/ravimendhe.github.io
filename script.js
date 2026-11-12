@@ -33,9 +33,9 @@ document.addEventListener("DOMContentLoaded", function () {
   // typing animation
   new Typed(".typing", {
     strings: [
-      "Software Engineer",
       "AI Engineer",
-      "Backend Engineer",
+      "AI Software Engineer",
+      "Software Engineer",
       "RAG & LLM Systems Builder",
     ],
     typeSpeed: 80,
