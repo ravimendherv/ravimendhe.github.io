@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" font-family="Arial, Helvetica, sans-serif">
+  <rect width="480" height="300" rx="16" fill="#fff7ed"/>
+  <text x="240" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#9a3412">StoryForge</text>
+  <g font-size="14" text-anchor="middle" fill="#0f172a">
+    <rect x="30" y="75" width="110" height="50" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/><text x="85" y="105">Writer</text>
+    <rect x="185" y="75" width="110" height="50" rx="10" fill="#fff" stroke="#2563eb" stroke-width="2.5"/><text x="240" y="105">Producer</text>
+    <rect x="340" y="75" width="110" height="50" rx="10" fill="#fff" stroke="#16a34a" stroke-width="2.5"/><text x="395" y="105">Reviewer</text>
+  </g>
+  <g stroke="#64748b" stroke-width="2.5" fill="#64748b">
+    <line x1="140" y1="100" x2="178" y2="100"/><polygon points="185,100 175,95 175,105"/>
+    <line x1="295" y1="100" x2="333" y2="100"/><polygon points="340,100 330,95 330,105"/>
+    <line x1="240" y1="125" x2="240" y2="158"/><polygon points="240,165 235,155 245,155"/>
+  </g>
+  <rect x="150" y="168" width="180" height="104" rx="10" fill="#0f172a"/>
+  <polygon points="225,195 225,245 265,220" fill="#fb923c"/>
+  <rect x="165" y="258" width="150" height="5" rx="2.5" fill="#334155"/><rect x="165" y="258" width="90" height="5" rx="2.5" fill="#fb923c"/>
+</svg>
